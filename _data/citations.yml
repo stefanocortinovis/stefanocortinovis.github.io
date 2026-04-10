@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-03-23'
+  last_updated: '2026-04-10'
 papers:
   2pcHzpgAAAAJ:2osOgNQ5qMEC:
     citations: 3
@@ -16,7 +16,7 @@ papers:
   2pcHzpgAAAAJ:UeHWp8X0CEIC:
     citations: 1
     title: Inverse-Free Sparse Variational Gaussian Processes
-    year: Unknown Year
+    year: '2026'
   2pcHzpgAAAAJ:qjMakFHDy7sC:
     citations: 5
     title: 'FAB-PPI: Frequentist, Assisted by Bayes, Prediction-Powered Inference'
