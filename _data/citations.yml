@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-05-18'
+  last_updated: '2026-06-19'
 papers:
   2pcHzpgAAAAJ:2osOgNQ5qMEC:
     citations: 4
@@ -22,7 +22,7 @@ papers:
     title: Inverse-Free Sparse Variational Gaussian Processes
     year: '2026'
   2pcHzpgAAAAJ:Y0pCki6q_DkC:
-    citations: 0
+    citations: 1
     title: Variational predictive resampling
     year: '2026'
   2pcHzpgAAAAJ:qjMakFHDy7sC:
