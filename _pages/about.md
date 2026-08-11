@@ -16,7 +16,8 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  visible: 5 # approximate number of news items visible before scrolling
+  limit: # leave blank to include all news items in the scrollable list
 ---
 
 I am a PhD student in the Department of Statistics at the University of Oxford, supervised by [François Caron](https://www.stats.ox.ac.uk/~caron/) and [Mark van der Wilk](https://mvdw.uk/).

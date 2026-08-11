@@ -1,10 +1,12 @@
 <div class="news">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
+    {% assign scrollable_news = include.limit and page.announcements.scrollable and news_size > 3 %}
+    {% assign visible_news_count = page.announcements.visible | default: 3 %}
     <div
       class="table-responsive"
-      {% if include.limit and page.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
+      {% if scrollable_news %}
+        style="max-height: {{ visible_news_count | times: 4 }}rem; overflow-y: auto"
       {% endif %}
     >
       <table class="table table-sm table-borderless">
