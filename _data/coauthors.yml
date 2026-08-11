@@ -2,17 +2,37 @@
   - firstname: ["Laurence", "L."]
     url: https://www.laurenceai.com
 
+"ashouritaklimi":
+  - firstname: ["Kianoosh", "Kia", "K."]
+    url: https://kiaashour.github.io/
+
+"battaglia":
+  - firstname: ["Laura", "L."]
+    url: https://llaurabatt.github.io/
+
 "caron":
   - firstname: ["Francois", "François", "F."]
     url: https://www.stats.ox.ac.uk/~caron
 
-"kilian":
-  - firstname: ["Valentin", "V."]
-    url: https://valentinkil.github.io
-
 "eleftheriadis":
   - firstname: ["Stefanos", "S."]
     url: https://stefanosele.github.io
+
+"frazier":
+  - firstname: ["David", "David T.", "D.", "D. T."]
+    url: https://dtfrazier.netlify.app/
+
+"holmes":
+  - firstname: ["Chris", "C."]
+    url: https://www.stats.ox.ac.uk/people/chris-holmes
+
+"jewson":
+  - firstname: ["Jack", "J."]
+    url: https://sites.google.com/view/jack-jewson-academic-profile/home
+
+"kilian":
+  - firstname: ["Valentin", "V."]
+    url: https://valentinkil.github.io
 
 "wilk":
   - firstname: ["Mark van der", "M."]
