@@ -18,4 +18,5 @@ services:
     volumes:
       - .:/srv/jekyll
     environment:
+      - BUNDLE_FORCE_RUBY_PLATFORM=true
       - JEKYLL_ENV=development

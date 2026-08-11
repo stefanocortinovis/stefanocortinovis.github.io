@@ -1,8 +1,8 @@
 ---
-layout: redirected
+layout: default
 permalink: /cv/
 title: CV
 nav: true
 nav_order: 2
-redirect_to: /assets/pdf/cv_cortinovis.pdf # you can also use external links here
+redirect: /assets/pdf/cv_cortinovis.pdf
 ---

@@ -29,10 +29,9 @@ RUN apt-get update -y && \
         inotify-tools \
         locales \
         nodejs \
+        npm \
         procps \
-        python3-pip \
-        zlib1g-dev && \
-    pip --no-cache-dir install --upgrade --break-system-packages nbconvert
+        zlib1g-dev
 
 # clean up
 RUN apt-get clean && \
@@ -46,6 +45,7 @@ RUN sed -i '/en_US.UTF-8/s/^# //g' /etc/locale.gen && \
 # set environment variables
 ENV EXECJS_RUNTIME=Node \
     JEKYLL_ENV=production \
+    BUNDLE_FORCE_RUBY_PLATFORM=true \
     LANG=en_US.UTF-8 \
     LANGUAGE=en_US:en \
     LC_ALL=en_US.UTF-8
