@@ -35,6 +35,10 @@ let applyTheme = () => {
 };
 
 let setHighlight = (theme) => {
+  if (!document.getElementById("highlight_theme_light") || !document.getElementById("highlight_theme_dark")) {
+    return;
+  }
+
   if (theme == "dark") {
     document.getElementById("highlight_theme_light").media = "none";
     document.getElementById("highlight_theme_dark").media = "";
@@ -62,8 +66,11 @@ let determineThemeSetting = () => {
 
 let initTheme = () => {
   let themeSetting = determineThemeSetting();
+  let theme = determineComputedTheme();
+
   document.documentElement.setAttribute("data-theme-setting", themeSetting);
-  document.documentElement.setAttribute("data-theme", determineComputedTheme());
+  document.documentElement.setAttribute("data-theme", theme);
+  setHighlight(theme);
 };
 
 let transTheme = () => {
@@ -76,5 +83,12 @@ let transTheme = () => {
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
   if (determineThemeSetting() == "system") {
     applyTheme();
+  }
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  let lightToggle = document.getElementById("light-toggle");
+  if (lightToggle) {
+    lightToggle.addEventListener("click", toggleThemeSetting);
   }
 });
